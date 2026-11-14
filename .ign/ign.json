@@ -1,0 +1,15 @@
+{
+  "template": {
+    "url": "https://github.com/tacogips/ign-template/swift-v1",
+    "path": "swift-v1",
+    "ref": "main"
+  },
+  "hash": "6dc5791ed902cf3724ca85dfbd1dc9ba75813821c7ace4d43dd6491064b05cc1",
+  "metadata": {
+    "generated_at": "2026-08-12T11:46:57.479692+09:00",
+    "generated_by": "ign update",
+    "template_name": "swift-v1",
+    "template_version": "1.0.0",
+    "ign_version": "0.1.25"
+  }
+}
